@@ -13,6 +13,7 @@ Rich Presence Discord yang mengikuti aplikasi desktop ChatGPT. Aktivitas dapat m
 ### Persyaratan
 
 - Windows 10 atau Windows 11
+- Git for Windows
 - Node.js 22.13 atau lebih baru
 - Discord Desktop sudah masuk ke akun
 - Aplikasi desktop ChatGPT dengan fitur Codex dari Microsoft Store
@@ -22,11 +23,16 @@ Proyek ini menggunakan Discord Application ID `1579905421307805828` yang disedia
 
 ### Instalasi
 
-1. Pasang Node.js 22.13 atau lebih baru dari [nodejs.org](https://nodejs.org/).
-2. Unduh repository melalui **Code → Download ZIP** di GitHub, lalu ekstrak ke folder tetap.
+1. Pasang [Git for Windows](https://git-scm.com/download/win) dan Node.js 22.13 atau lebih baru dari [nodejs.org](https://nodejs.org/).
+2. Buka PowerShell dan clone repository:
+
+```powershell
+git clone https://github.com/dambaskara01/chatgpt-desktop-rpc.git
+cd chatgpt-desktop-rpc
+```
+
 3. Buka Discord Desktop dan masuk ke akun.
-4. Buka PowerShell di folder proyek.
-5. Jalankan `npm run setup`.
+4. Jalankan `npm run setup`.
 
 Perintah ini menjalankan layanan dan menambahkan shortcut ke Startup Windows untuk akun Anda. Layanan akan mulai otomatis saat Anda masuk ke Windows. `npm install` tidak diperlukan karena proyek ini menggunakan modul bawaan Node.js.
 
@@ -84,6 +90,7 @@ Discord Rich Presence for the ChatGPT desktop app. The activity can show the sel
 ### Requirements
 
 - Windows 10 or Windows 11
+- Git for Windows
 - Node.js 22.13 or newer
 - Discord Desktop signed in to your account
 - The ChatGPT desktop app with Codex from the Microsoft Store
@@ -93,11 +100,16 @@ This project uses Discord Application ID `1579905421307805828`, provided by the 
 
 ### Installation
 
-1. Install Node.js 22.13 or newer from [nodejs.org](https://nodejs.org/).
-2. Download the repository using **Code → Download ZIP** on GitHub, then extract it to a permanent folder.
+1. Install [Git for Windows](https://git-scm.com/download/win) and Node.js 22.13 or newer from [nodejs.org](https://nodejs.org/).
+2. Open PowerShell and clone the repository:
+
+```powershell
+git clone https://github.com/dambaskara01/chatgpt-desktop-rpc.git
+cd chatgpt-desktop-rpc
+```
+
 3. Open Discord Desktop and sign in.
-4. Open PowerShell in the project folder.
-5. Run `npm run setup`.
+4. Run `npm run setup`.
 
 This starts the service and adds a shortcut to Windows Startup for your account. The service will start automatically when you sign in to Windows. You do not need to run `npm install`, because the project uses built-in Node.js modules.
 
